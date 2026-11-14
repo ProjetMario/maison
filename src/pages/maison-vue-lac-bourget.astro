@@ -42,6 +42,14 @@ const faqs = [
     answer: `La maison offre ${property.area} m² habitables, ${property.bedrooms} chambres, un garage double, une construction de ${property.yearBuilt}, un DPE ${property.dpe} et un GES ${property.ges}.`,
   },
   {
+    question: 'Quel est le montant estimé des dépenses annuelles d’énergie ?',
+    answer: `L’estimation communiquée sur le DPE se situe entre ${property.annualEnergyCost.min.toLocaleString('fr-FR')} et ${property.annualEnergyCost.max.toLocaleString('fr-FR')} € par an. La classe énergie est ${property.dpe} et la classe climat est ${property.ges}. Les années de référence sont à vérifier sur le diagnostic.`,
+  },
+  {
+    question: 'Que faut-il vérifier avant de visiter cette maison avec vue lac ?',
+    answer: 'La maison est située à Voglans et ne dispose pas d’un accès privé au lac. Lors de la visite, appréciez les escaliers, le voisinage, les vis-à-vis et les bruits possibles de la voie rapide et de l’aéroport.',
+  },
+  {
     question: 'Comment visiter la maison ?',
     answer: `La visite se prépare directement avec les propriétaires depuis la page contact du site ou par téléphone au ${property.phoneDisplay}.`,
   },
