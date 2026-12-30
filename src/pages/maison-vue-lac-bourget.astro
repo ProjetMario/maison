@@ -7,8 +7,6 @@ import { absoluteUrl, price } from '../data/seo';
 import heroImg from '../gallery/landing/LANDING 2.jpg';
 import poolImg from '../gallery/description-des-pieces/PSICINE 1.jpg';
 
-const title = `Maison vue lac du Bourget à vendre | Voglans ${price()}`;
-const description = `Maison à vendre avec vue sur le lac du Bourget à Voglans : ${property.area} m², ${property.bedrooms} chambres, piscine chauffée, garage double, DPE ${property.dpe}. Vente entre particuliers.`;
 const facts = [
   ['Prix', price()],
   ['Surface habitable', `${property.area} m²`],
@@ -67,13 +65,13 @@ const schema = [
 ];
 ---
 
-<MainLayout title={title} description={description} schema={schema}>
+<MainLayout schema={schema}>
   <article class="editorial seo-landing">
     <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="/">Accueil</a><span>/</span><span>Maison vue lac du Bourget</span></nav>
     <header class="editorial-header">
       <p class="section-eyebrow">Maison vue lac du Bourget · Voglans</p>
-      <h1>Maison à vendre avec vue sur le lac du Bourget</h1>
-      <p class="lead">Une maison contemporaine en duplex inversé, vendue directement par les propriétaires, avec vue sur le lac du Bourget et la Dent du Chat, piscine chauffée, garage double et DPE {property.dpe}.</p>
+      <h1>Prix et caractéristiques de la maison</h1>
+      <p class="lead">Nous vendons cette maison de {property.area} m² à {property.city} au prix de {price()}. Construite en {property.yearBuilt}, elle compte {property.bedrooms} chambres et un garage double. DPE {property.dpe}, GES {property.ges}.</p>
       <div class="seo-cta-row">
         <a class="btn btn-primary" href="/contact/">Planifier une visite</a>
         <a class="btn btn-outline" href="/description/">Voir les pièces</a>

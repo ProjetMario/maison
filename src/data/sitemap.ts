@@ -3,7 +3,11 @@ import { publishedGuides } from './guides';
 import { area, areaEnabled, areaPaths, townPath } from './area';
 import updates from './content-updates.json';
 
-export const lastModified = (path: string) => path.startsWith('/reperes/') ? updates.area : updates.pages;
+export function lastModified(path: string) {
+  if (path.startsWith('/reperes/')) return updates.area;
+  if (pages[path] && !path.startsWith('/en/')) return updates.listing;
+  return updates.pages;
+}
 export const contentPaths = [...Object.keys(pages), ...publishedGuides.map(guide => `/guides/${guide.slug}/`), ...areaPaths];
 export const sitemapGroups = [
   { name: 'maison', paths: [...Object.keys(pages), ...publishedGuides.map(guide => `/guides/${guide.slug}/`)] },

@@ -11,10 +11,8 @@ import { price } from '../data/seo';
 		<div class="container-narrow">
 			<div class="section-header">
 				<p class="section-eyebrow">Vente directe</p>
-				<h1 class="section-title">Nous contacter</h1>
-				<p class="section-desc">
-					Vente entre particuliers, sans intermédiaire. Prix : {price()}, DPE {property.dpe}.
-				</p>
+				<h1 class="section-title">Organiser une visite à Voglans</h1>
+				<p class="section-desc">Pour visiter la maison ou poser une question, appelez-nous au <a href={`tel:${property.phone}`} data-contact="phone">{property.phoneDisplay}</a>. Nous vendons directement au prix de {price()}.</p>
 			</div>
 		</div>
 	</section>
